@@ -24,7 +24,7 @@ from .prompt import prompt
 # --- Config -----------------------------------------------------------------
 INDEX_NAME = "medical-chatbot"
 EMBEDDING_MODEL = "qwen3-embedding:0.6b"
-LLM_MODEL = "gemini-3.6-flash"
+LLM_MODEL = "gemini-2.5-flash"
 DATA_DIR = "data"
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 200
