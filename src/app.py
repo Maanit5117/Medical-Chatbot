@@ -86,10 +86,9 @@ def process_query(question: str):
                 "source": doc.metadata.get("source", "data/Medical_book.pdf"),
                 "content": doc.page_content[:400] + ("..." if len(doc.page_content) > 400 else "")
             })
-
         return {
             "answer": answer,
-            "sources": sources
+            "sources": sources 
         }, 200
     except Exception as err:
         err_str = str(err)
